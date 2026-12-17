@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Residues>
+  <Residue name="HDX">
+    <Atom name="O" type="hydroxyl-O"/>
+  </Residue>
+  <Residue name="HOH">
+    <Atom name="O"  type="spce-O"/>
+    <Atom name="H1" type="spce-H"/>
+    <Atom name="H2" type="spce-H"/>
+    <Bond from="O" to="H1"/>
+    <Bond from="O" to="H2"/>
+  </Residue>
+  <Residue name="CLO">
+    <Atom name="Clc"   type="Clc"/>
+    <Atom name="Oc1"   type="Oc" />
+    <Atom name="Oc2"   type="Oc" />
+    <Atom name="Oc3"   type="Oc" />
+    <Atom name="Oc4"   type="Oc" />
+    <Bond from="Clc"   to="Oc1"/>
+    <Bond from="Clc"   to="Oc2"/>
+    <Bond from="Clc"   to="Oc3"/>
+    <Bond from="Clc"   to="Oc4"/>
+  </Residue>
+  <Residue name="Li">
+    <Atom name="Li" type="Li" />
+  </Residue>
+  <Residue name="Na">
+    <Atom name="Na" type="Na" />
+  </Residue>
+</Residues>
+  

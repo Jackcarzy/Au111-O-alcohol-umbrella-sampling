@@ -1,0 +1,24 @@
+<Residues>
+  <Residue name="PA6">
+    <Bond from="C02" to="C00" />
+    <Bond from="C01" to="C00" />
+    <Bond from="C05" to="C01" />
+    <Bond from="C06" to="C05" />
+    <Bond from="C03" to="C02" />
+    <Bond from="O04" to="C03" />
+    <Bond from="H0I" to="C03" />
+    <Bond from="H0J" to="C03" />
+    <Bond from="H0G" to="C02" />
+    <Bond from="H0H" to="C02" />
+    <Bond from="H0E" to="C00" />
+    <Bond from="H0F" to="C00" />
+    <Bond from="H0C" to="C01" />
+    <Bond from="H0D" to="C01" />
+    <Bond from="H0A" to="C05" />
+    <Bond from="H0B" to="C05" />
+    <Bond from="H07" to="C06" />
+    <Bond from="H08" to="C06" />
+    <Bond from="H09" to="C06" />
+    <Bond from="H0K" to="O04" />
+  </Residue>
+</Residues>
